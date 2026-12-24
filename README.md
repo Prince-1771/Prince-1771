@@ -1,40 +1,49 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:101E3C,60:2563EB,100:14B8A6&text=Prince%20Patel&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Python%20Beginner%20%7C%20BCA%20Student&descAlignY=65&descSize=17" alt="Prince Patel | Python Beginner, BCA Student" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:111827,48:4338CA,100:0891B2&text=Prince%20Patel&fontColor=ffffff&fontSize=50&fontAlignY=37&desc=BCA%20Student%20%7C%20Python%20Beginner&descAlignY=64&descSize=18" alt="Prince Patel | BCA Student and Python Beginner" width="100%"/>
 
-# Hi, I'm Prince 👋
+### Hi, I'm Prince Patel 👋
 
-**BCA student · Python learner**
+**Learning Python, building practical projects, one step at a time.**
 
-I'm learning Python step by step by building small, practical projects and improving my programming logic.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-patel-50ba82368/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-patel-50ba82368/) &nbsp; ![BCA Student](https://img.shields.io/badge/BCA-Student-4338CA?style=for-the-badge)
 
 </div>
 
-## 🧰 Tools & concepts
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Python Basics](https://img.shields.io/badge/Python%20Basics-0D9488?style=for-the-badge)
-![Functions](https://img.shields.io/badge/Functions-6C63FF?style=for-the-badge)
-![Data Structures](https://img.shields.io/badge/Data%20Structures-DC2626?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## 🚀 Featured Python projects
-
-| Project | What it does |
-| --- | --- |
-| 🎓 [Student Performance System](https://github.com/Prince-1771/student-performance-system) | Student records, grades, class reports, subject analysis and ranking |
-| 💸 [Expense & Split-Bill Tracker](https://github.com/Prince-1771/expense-split-bill-tracker) | Group expenses, equal shares, balances and spending breakdowns |
-| 🏦 [Python Banking System](https://github.com/Prince-1771/python-banking-system) | Menu-driven practice app for basic banking operations |
-
-## 📚 Currently learning
-
-- Python variables, data types, conditions and loops
-- Functions, lists, tuples, dictionaries and sets
-- Input validation, problem-solving and simple CLI applications
+## 💻 My toolkit
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=85&section=footer&color=0:101E3C,60:2563EB,100:14B8A6" alt="" width="100%"/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+
+![Python Fundamentals](https://img.shields.io/badge/Python%20Fundamentals-4338CA?style=flat-square)
+![Functions](https://img.shields.io/badge/Functions-0891B2?style=flat-square)
+![Collections](https://img.shields.io/badge/Collections-0D9488?style=flat-square)
+
+</div>
+
+## 🚀 Featured projects
+
+| Project | What I built | Explore |
+| :--- | :--- | :---: |
+| 🏦 **Python Banking System** | Demo banking menu: deposits, withdrawals, transfers and balance enquiries. | [![Code](https://img.shields.io/badge/View%20Code-4338CA?style=flat-square&logo=github&logoColor=white)](https://github.com/Prince-1771/python-banking-system) |
+| 🎓 **Student Performance System** | Student records, grading, subject reports and rankings. | [![Code](https://img.shields.io/badge/View%20Code-0891B2?style=flat-square&logo=github&logoColor=white)](https://github.com/Prince-1771/student-performance-system) |
+| 💸 **Expense & Split-Bill Tracker** | Shared expenses, equal splits, personal balances and category totals. | [![Code](https://img.shields.io/badge/View%20Code-0D9488?style=flat-square&logo=github&logoColor=white)](https://github.com/Prince-1771/expense-split-bill-tracker) |
+
+## 📚 My learning journey
+
+- **Fundamentals:** variables, data types, operators, conditions and loops
+- **Collections:** lists, tuples, dictionaries and sets
+- **Practice:** functions, input validation and command-line programs
+
+<div align="center">
+
+> *Learn by doing. Improve with every project.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=85&section=footer&color=0:111827,48:4338CA,100:0891B2" alt="" width="100%"/>
+
 </div>
